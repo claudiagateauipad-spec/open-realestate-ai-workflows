@@ -1,0 +1,40 @@
+{
+  "model": "buyer-investor-lead-score",
+  "version": "1.0",
+  "weights": {
+    "budgetConfirmed": 25,
+    "timelineUnder90Days": 20,
+    "purchasePurposeConfirmed": 15,
+    "areaConfirmed": 10,
+    "financingStatusConfirmed": 15,
+    "contactConsent": 10,
+    "propertyViewed": 5
+  },
+  "bands": {
+    "hot": {
+      "min": 80,
+      "action": "assign_to_agent_now",
+      "slaMinutes": 15
+    },
+    "warm": {
+      "min": 50,
+      "action": "nurture_within_one_business_day",
+      "slaMinutes": 1440
+    },
+    "cold": {
+      "min": 0,
+      "action": "add_to_compliant_nurture",
+      "slaMinutes": 2880
+    }
+  },
+  "disallowedCriteria": [
+    "ethnicity",
+    "nationality",
+    "religion",
+    "disability",
+    "gender",
+    "familyStatus",
+    "protected_class"
+  ],
+  "humanReviewRequired": true
+}

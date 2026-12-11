@@ -1,0 +1,58 @@
+{
+  "name": "Luxury apartment video",
+  "format": "9:16",
+  "durationSeconds": 30,
+  "scenes": [
+    {
+      "id": 1,
+      "startSeconds": 0,
+      "durationSeconds": 4,
+      "shot": "Exterior wide establishing shot",
+      "copy": "{{hook_verified}}",
+      "motion": "Slow push-in",
+      "caption": "{{zona}}"
+    },
+    {
+      "id": 2,
+      "startSeconds": 4,
+      "durationSeconds": 7,
+      "shot": "Living room reveal",
+      "copy": "{{living_room_feature}}",
+      "motion": "Gimbal lateral",
+      "caption": "{{superficie}}"
+    },
+    {
+      "id": 3,
+      "startSeconds": 11,
+      "durationSeconds": 7,
+      "shot": "Kitchen detail",
+      "copy": "{{kitchen_feature}}",
+      "motion": "Macro to wide",
+      "caption": "Detalles"
+    },
+    {
+      "id": 4,
+      "startSeconds": 18,
+      "durationSeconds": 6,
+      "shot": "Bedroom and view",
+      "copy": "{{bedroom_feature}}",
+      "motion": "Static to window",
+      "caption": "{{habitaciones}}"
+    },
+    {
+      "id": 5,
+      "startSeconds": 24,
+      "durationSeconds": 6,
+      "shot": "Exterior or entrance",
+      "copy": "{{cta}}",
+      "motion": "Soft pull-back",
+      "caption": "{{precio}}"
+    }
+  ],
+  "reviewRequired": [
+    "Property facts",
+    "Price and availability",
+    "Image rights",
+    "No misleading visual enhancements"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "event": "lead.qualified",
+  "eventId": "evt_anon_001",
+  "occurredAt": "2026-12-11T06:14:09Z",
+  "source": "website",
+  "lead": {
+    "id": "lead_anon_001",
+    "name": "Ejemplo Nombre",
+    "email": "example@example.invalid",
+    "phone": "+000000000",
+    "consent": {
+      "marketing": true,
+      "timestamp": "2026-12-11T06:13:30Z",
+      "channel": "website"
+    }
+  },
+  "property": {
+    "id": "property_anon_001",
+    "type": "apartment",
+    "zone": "coastal-zone",
+    "budgetMax": 450000,
+    "currency": "EUR",
+    "purpose": "residential"
+  },
+  "qualification": {
+    "score": 85,
+    "band": "hot",
+    "recommendedAction": "assign_to_agent_now"
+  },
+  "security": {
+    "signature": "hmac-sha256-signature",
+    "nonce": "unique-request-nonce"
+  }
+}

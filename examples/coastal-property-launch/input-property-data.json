@@ -1,0 +1,32 @@
+{
+  "property": {
+    "id": "anon-coastal-001",
+    "type": "apartment",
+    "zone": "coastal zone",
+    "surface": "135 m2",
+    "rooms": 3,
+    "price": 480000,
+    "currency": "EUR",
+    "availability": "confirmed",
+    "verifiedFeatures": [
+      "terrace",
+      "south orientation",
+      "parking space",
+      "2024 renovation"
+    ]
+  },
+  "market": {
+    "period": "2026-Q2",
+    "source": "official statistics portal",
+    "medianComparablePrice": 465000
+  },
+  "audience": {
+    "primary": "owner-occupier",
+    "secondary": "long-term investor"
+  },
+  "restrictions": {
+    "noExactAddress": true,
+    "noOwnerData": true,
+    "noYieldGuarantee": true
+  }
+}
